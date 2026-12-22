@@ -28,6 +28,7 @@ dev = [
 ]
 
 [tool.uv]
+exclude-newer = "3 days" # Set per project so that uv.lock does not depend on the global uv config
 package = false # Do not install as a package
 
 
